@@ -1,6 +1,11 @@
+/*  HIDE ELEMENTS */
+
 #workskin .hide {
   display: none;
 }
+
+/* /HIDE ELEMENTS */
+/*  PAPER AND HANDWRITING */
 
 /*  1 - Colors and sizes */
 /*  1.1 - Colors */
@@ -568,3 +573,5 @@
 
 /* /2.3 - Priority overrides */
 /* /2 - Layout */
+
+/* /PAPER AND HANDWRITING */
