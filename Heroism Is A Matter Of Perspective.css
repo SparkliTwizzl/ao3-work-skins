@@ -11,6 +11,11 @@
 /*  1.1 - Text colors */
 /*  1.1.1 - Named character text colors */
 
+#workskin .ayu {
+  color: #fafafa;
+  background-color: #6e0000e0;
+}
+
 #workskin .chiaki {
   color: #ffd68b;
   background-color: #2a3f10e0;
