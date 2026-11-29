@@ -1,179 +1,452 @@
 /*  1 - Colors */
 /*  1.1 - Text colors */
+/*  1.1.1 - Greys */
 
 #workskin .text.black {
   color: #000000;
 }
 
-#workskin .text.blue {
-  color: #00a0df;
-}
-
-#workskin .text.brown {
-  color: #8b5814;
-}
-
-#workskin .text.crimson {
-  color: #d80000;
-}
-
-#workskin .text.cyan {
-  color: #00e3eb;
-}
-
 #workskin .text.dark-grey {
-  color: #666666;
+  color: #5f5f5f;
 }
 
-#workskin .text.green {
-  color: #07b102;
-}
-
-#workskin .text.indigo {
-  color: #0400ff;
+#workskin .text.grey {
+  color: #858585;
 }
 
 #workskin .text.light-grey {
-  color: #a3a3a3;
-}
-
-#workskin .text.lime {
-  color: #94e400;
-}
-
-#workskin .text.magenta {
-  color: #ff00ff;
-}
-
-#workskin .text.orange {
-  color: #d86100;
-}
-
-#workskin .text.pink {
-  color: #ff00c8;
-}
-
-#workskin .text.purple {
-  color: #c23eff;
-}
-
-#workskin .text.red {
-  color: #ff0000;
-}
-
-#workskin .text.tan {
-  color: #dab588;
-}
-
-#workskin .text.teal {
-  color: #00d394;
-}
-
-#workskin .text.yellow {
-  color: #ddc700;
+  color: #bebebe;
 }
 
 #workskin .text.white {
   color: #e0e0e0;
 }
 
+/* /1.1.1 - Greys */
+/*  1.1.2 - Browns */
+
+#workskin .text.dark-brown {
+  color: #61441f;
+}
+
+#workskin .text.brown {
+  color: #a77534;
+}
+
+#workskin .text.pastel-brown,
+#workskin .text.tan {
+  color: #f0c99a;
+}
+
+/* /1.1.2 - Browns */
+/*  1.1.3 - Reds */
+
+#workskin .text.dark-red,
+#workskin .text.crimson {
+  color: #9e0000;
+}
+
+#workskin .text.red {
+  color: #ff0000;
+}
+
+#workskin .text.pastel-red {
+  color: #ffacac;
+}
+
+/* /1.1.3 - Reds */
+/*  1.1.4 - Oranges */
+
+#workskin .text.dark-orange {
+  color: #974400;
+}
+
+#workskin .text.orange {
+  color: #ff7300;
+}
+
+#workskin .text.pastel-orange {
+  color: #ffc89b;
+}
+
+/* /1.1.4 - Oranges */
+/*  1.1.5 - Yellows */
+
+#workskin .text.dark-yellow {
+  color: #837709;
+}
+
+#workskin .text.yellow {
+  color: #ffe712;
+}
+
+#workskin .text.yellow.pastel {
+  color: #fdf6b6;
+}
+
+/* /1.1.5 - Yellows */
+/*  1.1.6 - Greens */
+
+#workskin .text.dark-green {
+  color: #047500;
+}
+
+#workskin .text.green {
+  color: #2ffa28;
+}
+
+#workskin .text.pastel-green {
+  color: #cbffc9;
+}
+
+#workskin .text.dark-lime {
+  color: #5c8d00;
+}
+
+#workskin .text.lime {
+  color: #b1ff20;
+}
+
+#workskin .text.pastel-lime {
+  color: #e7ffba;
+}
+
+/* /1.1.6 - Greens */
+/*  1.1.7 - Teals */
+
+#workskin .text.dark-cyan {
+  color: #009196;
+}
+
+#workskin .text.cyan {
+  color: #00f7ff;
+}
+
+#workskin .text.pastel-cyan {
+  color: #b6fdff;
+}
+
+#workskin .text.dark-teal {
+  color: #00976a;
+}
+
+#workskin .text.teal {
+  color: #13ffb8;
+}
+
+#workskin .text.teal.pastel {
+  color: #bbffeb;
+}
+
+/* /1.1.7 - Teals */
+/*  1.1.8 - Blues */
+
+#workskin .text.dark-blue {
+  color: #0085b9;
+}
+
+#workskin .text.blue {
+  color: #5dd1ff;
+}
+
+#workskin .text.pastel-blue {
+  color: #bcebfd;
+}
+
+/* /1.1.8 - Blues */
+/*  1.1.9 - Indigos */
+
+#workskin .text.dark-indigo {
+  color: #0300a0;
+}
+
+#workskin .text.indigo {
+  color: #0400ff;
+}
+
+#workskin .text.light-indigo {
+  color: #5b58ff;
+}
+
+#workskin .text.pastel-indigo {
+  color: #a4a3ff;
+}
+
+/* /1.1.9 - Indigos */
+/*  1.1.10 - Purples */
+
+#workskin .text.dark-magenta {
+  color: #960096;
+}
+
+#workskin .text.magenta {
+  color: #ff00ff;
+}
+
+#workskin .text.pastel-magenta {
+  color: #ffa6ff;
+}
+
+#workskin .text.dark-purple {
+  color: #5e008a;
+}
+
+#workskin .text.purple {
+  color: #ae00ff;
+}
+
+#workskin .text.light-purple {
+  color: #cd61ff;
+}
+
+#workskin .text.pastel-purple {
+  color: #e9b9ff;
+}
+
+/* /1.1.10 - Purples */
+/*  1.1.11 - Pinks */
+
+#workskin .text.dark-pink {
+  color: #920072;
+}
+
+#workskin .text.pink {
+  color: #ff00c8;
+}
+
+#workskin .text.light-pink {
+  color: #ff70e0;
+}
+
+#workskin .text.pastel-pink {
+  color: #ffbdf1;
+}
+
+/* /1.1.11 - Pinks */
 /* /1.1 - Text colors */
 /*  1.2 - Background colors */
+/*  1.2.1 - Greys */
 
 #workskin .text.on-black {
-  background-color: #000000;
-}
-
-#workskin .text.on-blue {
-  background-color: #00a0df;
-}
-
-#workskin .text.on-brown {
-  background-color: #8b5814;
-}
-
-#workskin .text.on-crimson {
-  background-color: #d80000;
-}
-
-#workskin .text.on-cyan {
-  background-color: #00e3eb;
+  background-color: #000000e0;
 }
 
 #workskin .text.on-dark-grey {
-  background-color: #666666;
+  background-color: #333333e0;
 }
 
-#workskin .text.on-green {
-  background-color: #07b102;
-}
-
-#workskin .text.on-indigo {
-  background-color: #0400ff;
+#workskin .text.on-grey {
+  background-color: #4d4d4de0;
 }
 
 #workskin .text.on-light-grey {
-  background-color: #a3a3a3;
-}
-
-#workskin .text.on-lime {
-  background-color: #94e400;
-}
-
-#workskin .text.on-magenta {
-  background-color: #ff00ff;
-}
-
-#workskin .text.on-orange {
-  background-color: #d86100;
-}
-
-#workskin .text.on-pink {
-  background-color: #ff00c8;
-}
-
-#workskin .text.on-purple {
-  background-color: #c23eff;
-}
-
-#workskin .text.on-red {
-  background-color: #ff0000;
-}
-
-#workskin .text.on-tan {
-  background-color: #dab588;
-}
-
-#workskin .text.on-teal {
-  background-color: #00d394;
-}
-
-#workskin .text.on-yellow {
-  background-color: #ddc700;
+  background-color: #a0a0a0e0;
 }
 
 #workskin .text.on-white {
-  background-color: #e0e0e0;
+  background-color: #cacacae0;
 }
 
+/* /1.2.1 - Greys */
+/*  1.2.2 - Browns */
+
+#workskin .text.on-dark-brown {
+  background-color: #422a0ae0;
+}
+
+#workskin .text.on-brown {
+  background-color: #ca8121e0;
+}
+
+#workskin .text.on-pastel-brown,
+#workskin .text.on-tan {
+  background-color: #e9cdabe0;
+}
+
+/* /1.2.2 - Browns */
+/*  1.2.3 - Reds */
+
+#workskin .text.on-dark-red,
+#workskin .text.on-crimson {
+  background-color: #530000e0;
+}
+
+#workskin .text.on-red {
+  background-color: #c41515e0;
+}
+
+#workskin .text.on-pastel-red {
+  background-color: #ffaaaae0;
+}
+
+/* /1.2.3 - Reds */
+/*  1.2.4 - Oranges */
+
+#workskin .text.on-dark-orange {
+  background-color: #4d2708e0;
+}
+
+#workskin .text.on-orange {
+  background-color: #cc6816e0;
+}
+
+#workskin .text.on-pastel-orange {
+  background-color: #ffcca3e0;
+}
+
+/* /1.2.4 - Oranges */
+/*  1.2.5 - Yellows */
+
+#workskin .text.on-dark-yellow {
+  background-color: #4b4409e0;
+}
+
+#workskin .text.on-yellow {
+  background-color: #d4c10fe0;
+}
+
+#workskin .text.on-pastel-yellow {
+  background-color: #fff7b0e0;
+}
+
+/* /1.2.5 - Yellows */
+/*  1.2.6 - Greens */
+
+#workskin .text.on-dark-green {
+  background-color: #094407e0;
+}
+
+#workskin .text.on-green {
+  background-color: #16d80fe0;
+}
+
+#workskin .text.on-pastel-green {
+  background-color: #baffb7e0;
+}
+
+#workskin .text.on-dark-lime {
+  background-color: #364e08e0;
+}
+
+#workskin .text.on-lime {
+  background-color: #9ae70be0;
+}
+
+#workskin .text.on-pastel-lime {
+  background-color: #e5ffb5e0;
+}
+
+/* /1.2.6 - Greens */
+/*  1.2.7 - Teals */
+
+#workskin .text.on-dark-cyan {
+  background-color: #064244e0;
+}
+
+#workskin .text.on-cyan {
+  background-color: #0dd9e0e0;
+}
+
+#workskin .text.on-pastel-cyan {
+  background-color: #b3fcffe0;
+}
+
+#workskin .text.on-dark-teal {
+  background-color: #074e39e0;
+}
+
+#workskin .text.on-teal {
+  background-color: #0ce4a3e0;
+}
+
+#workskin .text.on-pastel-teal {
+  background-color: #b0ffe7e0;
+}
+
+/* /1.2.7 - Teals */
+/*  1.2.8 - Blues */
+
+#workskin .text.on-dark-blue {
+  background-color: #08384be0;
+}
+
+#workskin .text.on-blue {
+  background-color: #0a9fdae0;
+}
+
+#workskin .text.on-pastel-blue {
+  background-color: #9fe4ffe0;
+}
+
+/* /1.2.8 - Blues */
+/*  1.2.9 - Indigos */
+
+#workskin .text.on-dark-indigo {
+  background-color: #25246be0;
+}
+
+#workskin .text.on-indigo {
+  background-color: #0400ffe0;
+}
+
+#workskin .text.on-light-indigo {
+  background-color: #6563ffe0;
+}
+
+#workskin .text.on-pastel-indigo {
+  background-color: #b4b3ffe0;
+}
+
+/* /1.2.9 - Indigos */
+/*  1.2.10 - Purples */
+
+#workskin .text.on-dark-magenta {
+  background-color: #500a50e0;
+}
+
+#workskin .text.on-magenta {
+  background-color: #e208e2e0;
+}
+
+#workskin .text.on-pastel-magenta {
+  background-color: #ffb4ffe0;
+}
+
+#workskin .text.on-dark-purple {
+  background-color: #390650e0;
+}
+
+#workskin .text.on-purple {
+  background-color: #a705f1e0;
+}
+
+#workskin .text.on-light-purple {
+  background-color: #cc5fffe0;
+}
+
+#workskin .text.on-pastel-purple {
+  background-color: #e9baffe0;
+}
+
+/* /1.2.10 - Purples */
+/*  1.2.11 - Pinks */
+
+#workskin .text.on-dark-pink {
+  background-color: #5c0a4ae0;
+}
+
+#workskin .text.on-pink {
+  background-color: #e909b8e0;
+}
+
+#workskin .text.on-light-pink {
+  background-color: #ff6ddfe0;
+}
+
+#workskin .text.on-pastel-pink {
+  background-color: #ffc5f3e0;
+}
+
+/* /1.2.11 - Pinks */
 /* /1.2 - Background colors */
 /* /1 - Colors */
-/*  2 - Styling */
-
-#workskin .text.cursive {
-  font-family: cursive;
-}
-
-#workskin .text.monospace {
-  font-family: monospace;
-}
-
-#workskin .text.sans-serif {
-  font-family: sans-serif;
-}
-
-#workskin .text.serif {
-  font-family: serif;
-}
-
-/* /2 - Styling */
