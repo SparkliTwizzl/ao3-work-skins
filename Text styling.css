@@ -542,3 +542,22 @@
 /* /1.2.11 - Pinks */
 /* /1.2 - Background colors */
 /* /1 - Colors */
+/*  2 - Styling */
+
+#workskin .text.cursive {
+  font-family: cursive;
+}
+
+#workskin .text.monospace {
+  font-family: monospace;
+}
+
+#workskin .text.sans-serif {
+  font-family: sans-serif;
+}
+
+#workskin .text.serif {
+  font-family: serif;
+}
+
+/* /2 - Styling */

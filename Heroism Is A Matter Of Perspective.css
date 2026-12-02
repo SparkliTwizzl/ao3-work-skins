@@ -1,13 +1,11 @@
-/*  0 - Hidden elements */
+/*  Hidden elements */
 
 #workskin .hide {
   display: none;
 }
 
-/* /0 - Hidden elements */
-/*  1 - Colors */
-/*  1.1 - Text colors */
-/*  1.1.1 - Named character text colors */
+/* /Hidden elements */
+/*  Named character text colors */
 
 #workskin .atsuhiro,
 #workskin .sleight {
@@ -106,10 +104,12 @@
   background-color: #2c1529e0;
 }
 
-/* /1.1.1 - Named character text colors */
-/*  1.1.2 - Generic text colors */
+/* /Named character text colors */
+/*  Basic text styling */
 
-/*  1.1.2.1 - Greys */
+/*  1 - Colors */
+/*  1.1 - Text colors */
+/*  1.1.1 - Greys */
 
 #workskin .text.black {
   color: #000000;
@@ -131,8 +131,8 @@
   color: #e0e0e0;
 }
 
-/* /1.1.2.1 - Greys */
-/*  1.1.2.2 - Browns */
+/* /1.1.1 - Greys */
+/*  1.1.2 - Browns */
 
 #workskin .text.dark-brown {
   color: #61441f;
@@ -155,8 +155,8 @@
   color: #f0c99a;
 }
 
-/* /1.1.2.2 - Browns */
-/*  1.1.2.3 - Reds */
+/* /1.1.2 - Browns */
+/*  1.1.3 - Reds */
 
 #workskin .text.dark-red,
 #workskin .text.crimson {
@@ -179,8 +179,8 @@
   color: #ffacac;
 }
 
-/* /1.1.2.3 - Reds */
-/*  1.1.2.4 - Oranges */
+/* /1.1.3 - Reds */
+/*  1.1.4 - Oranges */
 
 #workskin .text.dark-orange {
   color: #974400;
@@ -202,8 +202,8 @@
   color: #ffc89b;
 }
 
-/* /1.1.2.4 - Oranges */
-/*  1.1.2.5 - Yellows */
+/* /1.1.4 - Oranges */
+/*  1.1.5 - Yellows */
 
 #workskin .text.dark-yellow {
   color: #837709;
@@ -225,8 +225,8 @@
   color: #fdf6b6;
 }
 
-/* /1.1.2.5 - Yellows */
-/*  1.1.2.6 - Greens */
+/* /1.1.5 - Yellows */
+/*  1.1.6 - Greens */
 
 #workskin .text.dark-green {
   color: #047500;
@@ -268,8 +268,8 @@
   color: #e7ffba;
 }
 
-/* /1.1.2.6 - Greens */
-/*  1.1.2.7 - Teals */
+/* /1.1.6 - Greens */
+/*  1.1.7 - Teals */
 
 #workskin .text.dark-cyan {
   color: #00858a;
@@ -311,8 +311,8 @@
   color: #bbffeb;
 }
 
-/* /1.1.2.7 - Teals */
-/*  1.1.2.8 - Blues */
+/* /1.1.7 - Teals */
+/*  1.1.8 - Blues */
 
 #workskin .text.dark-blue {
   color: #0076a5;
@@ -334,8 +334,8 @@
   color: #bcebfd;
 }
 
-/* /1.1.2.8 - Blues */
-/*  1.1.2.9 - Indigos */
+/* /1.1.8 - Blues */
+/*  1.1.9 - Indigos */
 
 #workskin .text.dark-indigo {
   color: #0300a0;
@@ -357,8 +357,8 @@
   color: #a4a3ff;
 }
 
-/* /1.1.2.9 - Indigos */
-/*  1.1.2.10 - Purples */
+/* /1.1.9 - Indigos */
+/*  1.1.10 - Purples */
 
 #workskin .text.dark-magenta {
   color: #960096;
@@ -400,8 +400,8 @@
   color: #e9b9ff;
 }
 
-/* /1.1.2.10 - Purples */
-/*  1.1.2.11 - Pinks */
+/* /1.1.10 - Purples */
+/*  1.1.11 - Pinks */
 
 #workskin .text.dark-pink {
   color: #920072;
@@ -423,8 +423,7 @@
   color: #ffbdf1;
 }
 
-/* /1.1.2.11 - Pinks */
-/* /1.1.2 - Generic text colors */
+/* /1.1.11 - Pinks */
 /* /1.1 - Text colors */
 /*  1.2 - Background colors */
 /*  1.2.1 - Greys */
@@ -671,10 +670,13 @@
 }
 
 /* /2 - Styling */
-/*  3 - Paper and handwriting */
-/*  3.1 - Colors and sizes */
-/*  3.1.1 - Colors */
-/*  3.1.1.1 - Paper types */
+
+/* /Basic text styling */
+/*  Paper and handwriting */
+
+/*  1 - Colors and sizes */
+/*  1.1 - Colors */
+/*  1.1.1 - Paper types */
 
 /* Base styling for all paper */
 #workskin .paper {
@@ -721,8 +723,8 @@
   background-color: inherit;
 }
 
-/* /3.1.1.1 - Paper types */
-/*  3.1.1.2 - Paper colors */
+/* /1.1.1 - Paper types */
+/*  1.1.2 - Paper colors */
 
 #workskin .paper.black {
   background-color: #383838;
@@ -828,8 +830,8 @@
   background-color: #ffffff;
 }
 
-/* /3.1.1.2 - Paper colors */
-/*  3.1.1.3 - Text colors */
+/* /1.1.2 - Paper colors */
+/*  1.1.3 - Text colors */
 
 #workskin .paper .text.black {
   color: #000000;
@@ -903,10 +905,10 @@
   color: #e0e0e0;
 }
 
-/* /3.1.1.3 - Text colors */
-/* /3.1.1 - Colors */
-/*  3.1.2 - Sizes */
-/*  3.1.2.1 - Text sizes */
+/* /1.1.3 - Text colors */
+/* /1.1 - Colors */
+/*  1.2 - Sizes */
+/*  1.2.1 - Text sizes */
 
 #workskin .paper .text {
   font-size: 1.15em;
@@ -928,14 +930,14 @@
   font-size: 0.9em;
 }
 
-/* /3.1.2.1 - Text sizes */
-/* /3.1.2 - Sizes */
-/* /3.1 - Colors and sizes */
-/*  3.2 - Layout */
-/*  3.2.1 - Paper */
-/*  3.2.1.2 - Paper type bases */
+/* /1.2.1 - Text sizes */
+/* /1.2 - Sizes */
+/* /1 - Colors and sizes */
+/*  2 - Layout */
+/*  2.1 - Paper */
+/*  2.1.2 - Paper type bases */
 
-/*  3.2.1.2.1 - Default */
+/*  2.1.2.1 - Default */
 
 #workskin .paper {
   border-radius: 1px;
@@ -956,8 +958,8 @@
   background: none;
 }
 
-/* /3.2.1.2.1 - Default */
-/*  3.2.1.2.2 - Lined papers */
+/* /2.1.2.1 - Default */
+/*  2.1.2.2 - Lined papers */
 
 #workskin .paper.college-ruled::before,
 #workskin .paper.notepad::before {
@@ -982,8 +984,8 @@
   z-index: 1;
 }
 
-/* /3.2.1.2.2 - Lined papers */
-/*  3.2.1.2.3 - Small papers */
+/* /2.1.2.2 - Lined papers */
+/*  2.1.2.3 - Small papers */
 
 #workskin .paper.index-card,
 #workskin .paper.sticky-note {
@@ -1039,9 +1041,9 @@
   width: 20em;
 }
 
-/* /3.2.1.2.3 - Small papers */
-/* /3.2.1.2 - Paper type bases */
-/*  3.2.1.3 - Paper components */
+/* /2.1.2.3 - Small papers */
+/* /2.1.2 - Paper type bases */
+/*  2.1.3 - Paper components */
 
 /* Blank page-header space */
 #workskin .paper.page-header td {
@@ -1064,10 +1066,10 @@
   position: relative;
 }
 
-/* /3.2.1.3 - Paper components */
-/* /3.2.1 - Paper */
-/*  3.2.2 - Text */
-/*  3.2.2.1 - Text bases */
+/* /2.1.3 - Paper components */
+/* /2.1 - Paper */
+/*  2.2 - Text */
+/*  2.2.1 - Text bases */
 
 /* Default styling for text on paper */
 #workskin .paper .text {
@@ -1111,8 +1113,8 @@
   text-align: center;
 }
 
-/* /3.2.2.1 - Text bases */
-/*  3.2.2.2 - Paper-specific text */
+/* /2.2.1 - Text bases */
+/*  2.2.2 - Paper-specific text */
 
 #workskin .paper.college-ruled .text,
 #workskin .paper.index-card.lined .text,
@@ -1120,10 +1122,10 @@
   line-height: 25px;
 }
 
-/*  3.2.2.2 - Paper-specific text */
-/* /3.2.2 - Text */
-/*  3.2.3 - Style adjustments */
-/*  3.2.3.1 - Slants */
+/*  2.2.2 - Paper-specific text */
+/* /2.2 - Text */
+/*  2.3 - Style adjustments */
+/*  2.3.1 - Slants */
 
 /* Component slants */
 #workskin .paper .slant-left,
@@ -1222,9 +1224,9 @@
   margin-top: auto;
 }
 
-/* /3.2.3.1 - Slants */
-/* /3.2.3 - Style adjustments */
-/*  3.2.3 - Priority overrides */
+/* /2.3.1 - Slants */
+/* /2.3 - Style adjustments */
+/*  2.3 - Priority overrides */
 
 /* Extra padding for text on papers with a left margin */
 #workskin .paper.college-ruled .text:not(.page-header-note) {
@@ -1235,6 +1237,377 @@
   left: 11%;
 }
 
-/* /3.2.3 - Priority overrides */
-/* /3.2 - Layout */
-/* /3 - Paper and handwriting */
+/* /2.3 - Priority overrides */
+/* /2 - Layout */
+
+/* /Paper and handwriting */
+/*  IRC client */
+
+/*  1 - Theme colors */
+/*  1.1 - Dark theme (Default) */
+
+/* Base colors */
+#workskin .irc,
+#workskin .irc.dark-theme {
+  background: #2c2c2c;
+  border-color: #686868;
+  color: #dedede;
+}
+
+/* Code blocks */
+#workskin .irc code,
+#workskin .irc.dark-theme code {
+  background-color: #444444;
+  border-color: #686868;
+  color: #fdab7f;
+}
+
+/* Chat channel headers */
+#workskin .irc h1,
+#workskin .irc.dark-theme h1 {
+  background-color: #444444;
+  border-color: #606060;
+  color: #c0c0c0;
+}
+
+/* Text input boxes */
+#workskin .irc .input-box,
+#workskin .irc .input-box.empty,
+#workskin .irc.dark-theme .input-box,
+#workskin .irc.dark-theme .input-box.empty {
+  background-color: #444444;
+}
+
+#workskin .irc .input-box,
+#workskin .irc.dark-theme .input-box {
+  color: #dedede;
+}
+
+#workskin .irc .input-box.empty,
+#workskin .irc.dark-theme .input-box.empty {
+  color: #808080;
+}
+
+/* Buttons surrounding text input boxes */
+#workskin .irc .input-box::after,
+#workskin .irc .input-box.empty::after,
+#workskin .irc .input-box::before,
+#workskin .irc .input-box.empty::before,
+#workskin .irc.dark-theme .input-box::after,
+#workskin .irc.dark-theme .input-box.empty::after,
+#workskin .irc.dark-theme .input-box::before,
+#workskin .irc.dark-theme .input-box.empty::before {
+  color: #c0c0c0;
+}
+
+/* Links within messages */
+#workskin .irc .link,
+#workskin .irc.dark-theme .link {
+  color: #88c5ff;
+}
+
+/* User mentions */
+#workskin .irc .mention,
+#workskin .irc.dark-theme .mention {
+  background-color: #408040;
+  color: white;
+}
+
+#workskin .irc .mention:hover,
+#workskin .irc.dark-theme .mention:hover {
+  background-color: #3daa3d;
+  color: white;
+}
+
+/* Highlighted messages */
+#workskin .irc .message-highlight,
+#workskin .irc.dark-theme .message-highlight {
+  background-color: #535328;
+}
+
+/* Typing indicators */
+#workskin .irc .typing,
+#workskin .irc.dark-theme .typing {
+  color: #909090;
+}
+
+/* /1.1 - Dark theme */
+/*  1.2 - Light theme */
+
+/* Base colors */
+#workskin .irc.light-theme {
+  background: #f9f9f9;
+  border-color: #c0c0c0;
+  color: #202020;
+}
+
+/* Code blocks */
+#workskin .irc.light-theme code {
+  background-color: #e8e8e8;
+  border-color: #b0b0b0;
+  color: #a54410;
+}
+
+/* Chat channel headers */
+#workskin .irc.light-theme h1 {
+  background-color: #e0e0e0;
+  border-color: #b0b0b0;
+  color: #707070;
+}
+
+/* Text input boxes */
+#workskin .irc.light-theme .input-box,
+#workskin .irc.light-theme .input-box.empty {
+  background-color: #e0e0e0;
+}
+
+#workskin .irc.light-theme .input-box {
+  color: #202020;
+}
+
+#workskin .irc.light-theme .input-box.empty {
+  color: #a0a0a0;
+}
+
+/* Buttons surrounding text input boxes */
+#workskin .irc.light-theme .input-box::after,
+#workskin .irc.light-theme .input-box.empty::after,
+#workskin .irc.light-theme .input-box::before,
+#workskin .irc.light-theme .input-box.empty::before {
+  color: #888888;
+}
+
+/* Links within messages */
+#workskin .irc.light-theme .link {
+  color: #4e92f8;
+}
+
+/* User mentions */
+#workskin .irc.light-theme .mention {
+  background-color: #b2f0a3;
+  color: black;
+}
+
+#workskin .irc.light-theme .mention:hover {
+  background-color: #429642;
+  color: white;
+}
+
+/* Highlighted messages */
+#workskin .irc.light-theme .message-highlight {
+  background-color: #ebebb6;
+}
+
+/* Typing indicators */
+#workskin .irc.light-theme .typing {
+  color: #909090;
+}
+
+/* /1.2 - Light theme */
+/* /1 - Theme colors */
+/*  2 - Layout */
+
+/* Base styling */
+#workskin .irc {
+  border-radius: 0.5em;
+  border-style: solid;
+  border-width: 2px;
+  font-family: "Helvetica";
+  padding: 10px;
+}
+
+/* Alternate styling for mobile UI */
+#workskin .irc.mobile {
+  left: 0;
+  margin: auto;
+  max-width: 30em;
+  position: relative;
+  right: 0;
+}
+
+/* Code blocks */
+#workskin .irc code {
+  border-style: solid;
+  border-width: 1.5px;
+  font-weight: bold;
+}
+
+/* Chat channel headers */
+#workskin .irc h1 {
+  border-bottom: 2px solid;
+  cursor: pointer;
+  font-size: 1.5em;
+  margin-top: 0;
+  overflow: hidden;
+  padding: 10px 10px;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Default element styling. (Prevents spillover from other styling.) */
+#workskin .irc span {
+  cursor: auto;
+  font-weight: normal;
+}
+
+/* Text input boxes */
+#workskin .irc .input-box,
+#workskin .irc .input-box.empty {
+  border-radius: 0.33em;
+  cursor: text;
+  padding: 2px 7px;
+  margin-top: 10px;
+  position: relative;
+  vertical-align: middle;
+}
+
+#workskin .irc .input-box:not(.typing ~ .input-box),
+#workskin .irc .input-box.empty:not(.typing ~ .input-box.empty) {
+  margin-top: 27px;
+}
+
+/* Buttons surrounding text input boxes */
+#workskin .irc .input-box::after,
+#workskin .irc .input-box.empty::after,
+#workskin .irc .input-box::before,
+#workskin .irc .input-box.empty::before {
+  cursor: pointer;
+  display: inline-block;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+/* "Send message" button after text input boxes */
+#workskin .irc .input-box::after,
+#workskin .irc .input-box.empty::after {
+  content: "\25b6";
+  font-size: 1.5em;
+  position: absolute;
+  right: 0.5em;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* "Upload file" button before text input boxes */
+#workskin .irc .input-box::before,
+#workskin .irc .input-box.empty::before {
+  content: "+";
+  font-size: 2em;
+  margin-right: 0.5em;
+}
+
+/* Usernames in text input boxes */
+#workskin .irc .input-box .user,
+#workskin .irc .input-box.empty .user {
+  cursor: text;
+}
+
+/* Links within messages */
+#workskin .irc .link {
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* User mentions */
+#workskin .irc .mention {
+  border-radius: 0.25em;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 1px 3px;
+}
+
+#workskin .irc .mention:hover {
+  text-decoration: underline;
+}
+
+/* Pad messages for readability's sake */
+#workskin .irc .message,
+#workskin .irc .message-highlight {
+  margin-bottom: 5px;
+}
+
+/* Usernames in messages */
+#workskin .irc .message .sender,
+#workskin .irc .message .user,
+#workskin .irc .message-highlight .sender,
+#workskin .irc .message-highlight .user {
+  cursor: pointer;
+}
+
+/* Decorate message senders */
+#workskin .irc .message .sender::after,
+#workskin .irc .message-highlight .sender::after {
+  content: "\003e";
+}
+
+#workskin .irc .message .sender::before,
+#workskin .irc .message-highlight .sender::before {
+  content: "\003c";
+}
+
+/* Replied message previews */
+#workskin .irc .reply {
+  cursor: pointer;
+  font-size: 0.85em;
+  font-style: italic;
+  max-width: 40em;
+  overflow: hidden;
+  padding-left: 20px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Decorate reply preview senders */
+#workskin .irc .reply .sender::after {
+  content: ": ";
+}
+
+#workskin .irc .reply .sender::before {
+  content: "reply to ";
+  font-weight: normal;
+}
+
+/* Override cursor for reply preview text */
+#workskin .irc .reply .text {
+  cursor: pointer;
+}
+
+/* Default styling for usernames */
+#workskin .irc .sender,
+#workskin .irc .user {
+  font-weight: bold;
+}
+
+/* Differentiate system messages from user messages */
+#workskin .irc .system {
+  font-style: italic;
+}
+
+/* Decorate message timestamps */
+#workskin .irc .time::after {
+  content: "]";
+}
+
+#workskin .irc .time::before {
+  content: "[";
+}
+
+/* Typing indicators */
+#workskin .irc .typing {
+  cursor: default;
+  font-size: 0.875em;
+  font-style: italic;
+  padding-left: 20px;
+}
+
+/* Override cursor for users in typing indicators */
+#workskin .irc .typing .user {
+  cursor: default;
+  font-weight: bold;
+}
+
+/* /2 - Layout */
+
+/* /IRC client */
