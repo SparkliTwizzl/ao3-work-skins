@@ -29,8 +29,16 @@
   color: #61441f;
 }
 
+#workskin .text.dim-brown {
+  color: #7a521e;
+}
+
 #workskin .text.brown {
   color: #a77534;
+}
+
+#workskin .text.light-brown {
+  color: #c59f6d;
 }
 
 #workskin .text.pastel-brown,
@@ -46,8 +54,16 @@
   color: #9e0000;
 }
 
+#workskin .text.dim-red {
+  color: #a80000;
+}
+
 #workskin .text.red {
   color: #ff0000;
+}
+
+#workskin .text.light-red {
+  color: #ff6767;
 }
 
 #workskin .text.pastel-red {
@@ -61,8 +77,16 @@
   color: #974400;
 }
 
+#workskin .text.dim-orange {
+  color: #b65200;
+}
+
 #workskin .text.orange {
   color: #ff7300;
+}
+
+#workskin .text.light-orange {
+  color: #ffa963;
 }
 
 #workskin .text.pastel-orange {
@@ -76,8 +100,16 @@
   color: #837709;
 }
 
+#workskin .text.dim-yellow {
+  color: #beac0a;
+}
+
 #workskin .text.yellow {
   color: #ffe712;
+}
+
+#workskin .text.light-yellow {
+  color: #fff067;
 }
 
 #workskin .text.pastel-yellow {
@@ -91,8 +123,16 @@
   color: #047500;
 }
 
+#workskin .text.dim-green {
+  color: #0fb10a;
+}
+
 #workskin .text.green {
   color: #2ffa28;
+}
+
+#workskin .text.light-green {
+  color: #84ff80;
 }
 
 #workskin .text.pastel-green {
@@ -103,8 +143,16 @@
   color: #5c8d00;
 }
 
+#workskin .text.dim-lime {
+  color: #7ab40d;
+}
+
 #workskin .text.lime {
   color: #b1ff20;
+}
+
+#workskin .text.light-lime {
+  color: #cdff70;
 }
 
 #workskin .text.pastel-lime {
@@ -115,11 +163,19 @@
 /*  1.1.7 - Teals */
 
 #workskin .text.dark-cyan {
-  color: #009196;
+  color: #00858a;
+}
+
+#workskin .text.dim-cyan {
+  color: #00b6bd;
 }
 
 #workskin .text.cyan {
   color: #00f7ff;
+}
+
+#workskin .text.light-cyan {
+  color: #83fbff;
 }
 
 #workskin .text.pastel-cyan {
@@ -130,8 +186,16 @@
   color: #00976a;
 }
 
+#workskin .text.dim-teal {
+  color: #02b680;
+}
+
 #workskin .text.teal {
   color: #13ffb8;
+}
+
+#workskin .text.light-teal {
+  color: #74ffd5;
 }
 
 #workskin .text.pastel-teal {
@@ -142,11 +206,19 @@
 /*  1.1.8 - Blues */
 
 #workskin .text.dark-blue {
-  color: #0085b9;
+  color: #0076a5;
+}
+
+#workskin .text.dim-blue {
+  color: #1a9fd3;
 }
 
 #workskin .text.blue {
-  color: #5dd1ff;
+  color: #47cbff;
+}
+
+#workskin .text.light-blue {
+  color: #8cdeff;
 }
 
 #workskin .text.pastel-blue {
@@ -158,6 +230,10 @@
 
 #workskin .text.dark-indigo {
   color: #0300a0;
+}
+
+#workskin .text.dim-indigo {
+  color: #0401bd;
 }
 
 #workskin .text.indigo {
@@ -179,8 +255,16 @@
   color: #960096;
 }
 
+#workskin .text.dim-magenta {
+  color: #b601b6;
+}
+
 #workskin .text.magenta {
   color: #ff00ff;
+}
+
+#workskin .text.light-magenta {
+  color: #ff66ff;
 }
 
 #workskin .text.pastel-magenta {
@@ -189,6 +273,10 @@
 
 #workskin .text.dark-purple {
   color: #5e008a;
+}
+
+#workskin .text.dim-purple {
+  color: #8d00ce;
 }
 
 #workskin .text.purple {
@@ -208,6 +296,10 @@
 
 #workskin .text.dark-pink {
   color: #920072;
+}
+
+#workskin .text.dim-pink {
+  color: #c5009a;
 }
 
 #workskin .text.pink {
